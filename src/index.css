@@ -1,0 +1,20 @@
+div{
+  background-color: lightslategray;
+  width: 400px;
+
+  margin: auto;
+  text-align: center;
+  border: 2px solid rgb(27, 46, 66);
+}
+h2{
+  background-color: azure;
+  width: 90px;
+  margin: auto;
+}
+button{
+  margin:20px;
+  background-color:rgb(212, 225, 238) ;
+  border: none;
+  width: 150px;
+  height: 30px;
+}
